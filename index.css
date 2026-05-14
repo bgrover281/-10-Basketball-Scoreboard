@@ -8,6 +8,8 @@ body {
 .container {
     display: flex;
     justify-content: space-around;
+    width: 700px;
+    margin: 0 auto;
     
 }
 
@@ -66,7 +68,7 @@ margin: 30px 0px;
  
  #reset-btn{
     position: absolute;
-    bottom: 20px;
+    top: 350px;
     left: 50vw;
     transform: translateX(-50%);
     color: #EEEEEE;
