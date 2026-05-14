@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    text-align: center;
+    background-color: #1B244A;
+    
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.names{
+    font-family: Verdana, Geneva, Tahoma, sans-serif ;
+    font-weight: 700;
+    font-size: 40px;
+    color: #EEEEEE;
+}
+.score-design{
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    color: #F94F6D;
+    background-color: #080001;
+    font-weight: 400;
+    font-size:  90px;
+    border-radius: 10px;
+    width: 155px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+
+.score-btns{
+background-color: #1B244A;
+margin: 30px 0px;
+    
+ }
+ 
+ .plus-1,
+ .plus-2,
+ .plus-3{
+    background-color: #1B244A;
+    padding: 10px;
+    color: #EEEEEE;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    border: #EEEEEE 1px solid;
+    border-radius: 5px;
+    transition: .5s;
+    font-size: 20px;
+ }
+ 
+ .plus-1:hover,
+ .plus-2:hover,
+ .plus-3:Hover{
+    padding: 14px;
+    color: #080001;
+    background-color: #EEEEEE;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    border: #EEEEEE 1px solid;
+    border-radius: 5px;
+    transition: .35s;
+    margin: 0px 3px;
+    
+ }
+ 
+ #reset-btn{
+    position: absolute;
+    bottom: 20px;
+    left: 50vw;
+    transform: translateX(-50%);
+    color: #EEEEEE;
+    background-color: transparent;
+    border: #EEEEEE 1px solid;;
+    border-radius: 5px;
+    padding: 10px 10px;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    transition: .5s;
+ }
+ 
+ #reset-btn:hover{
+    padding: 14px;
+    color: #080001;
+    background-color: #EEEEEE;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    border: #EEEEEE 1px solid;
+    border-radius: 5px;
+    transition: .35s;
+    margin: 0px 3px;
+ }
